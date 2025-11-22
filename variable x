@@ -1,0 +1,7 @@
+# Capacitación de TIC's
+
+x = 0  # Declaramos el valor de la variable "x"
+
+while (x < 10):  # Ciclo que se ejecuta mientras x sea menor que 10
+    x += 1  # Sumamos uno a x (x = x + 1)
+    print(x)  # Imprimimos "x"
